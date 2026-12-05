@@ -9,7 +9,7 @@ if (!user || !/^[\w-]+$/.test(user) || !/^[\w.-]+$/.test(repo)) {
 }
 
 const readme = readFileSync('README.md', 'utf8')
-if (!readme.includes('YOUR-USERNAME')) {
+if (!readme.includes('Innocent8475')) {
   console.error('The links are already filled in. Edit README.md and package.json by hand to change them.')
   process.exit(1)
 }
